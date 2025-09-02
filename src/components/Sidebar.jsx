@@ -34,7 +34,7 @@ const Sidebar = () => {
   ];
 
   return (
-    <div className="w-64 bg-white shadow-lg flex flex-col h-screen">
+   <div className="w-64 bg-white shadow-lg flex flex-col h-screen sticky top-0">
       <div className="p-5 text-2xl font-bold text-blue-600 tracking-wide border-b">UK DASHBOARD </div>
       <nav className="flex-1 overflow-y-auto">
         {menu.map((item, index) =>

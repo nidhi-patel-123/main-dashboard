@@ -13,6 +13,7 @@ import Payroll from "./components/Payroll";
 import Settings from "./components/Settings";
 import Header from "./components/Header";
 import Employees from "./pages/Employees";
+import AdminLogin from "./pages/AdminLogin";
 
 function App() {
   // Centralized state for employees
@@ -20,6 +21,7 @@ function App() {
 
   return (
     <Router>
+      {/* <AdminLogin/> */}
       <div className="flex">
         {/* Sidebar */}
         <Sidebar />
